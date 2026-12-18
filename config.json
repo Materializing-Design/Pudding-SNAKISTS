@@ -1,5 +1,5 @@
 {
-  "name": "Pudding -- your game title goes here",
-  "author": "Materializing Design -- the designers' name(s) go here",
-  "description": "A template GitHub Repository for you to generate repos from. Then in the builds folder add static html (other platforms go to itch.io and its devlogs) builds of your game. From repo settings, go to the Pages tab and select GitHub actions as the deploy mechanism it will automatically deploy the page for your repo on every push. For more instructions see the Readme.md."
+  "name": "SNAKISTS",
+  "author": "Pippin Barr",
+  "description": "*Twenty ways to think about a snake! Is it an alarmist?! A nudist?! A conformist?! Crossing tasks off its checklist!? Or just doing the twist!? You get the gist!* *SNAKISTS* is a direct sequel to [*SNAKISMS*](https://pippinbarr.com/SNAKISMS/info/). I thought it would be pretty fun to take on the variations challenge with Snake one more time. The world of ists is a weirder and less philosophical world than the isms, and so are the games. Heist, typist, ... onanist. You know you want to. *SNAKISTS* was created using [Phaser 3](https://phaser.io/)."
 }

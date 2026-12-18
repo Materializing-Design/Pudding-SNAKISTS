@@ -1,0 +1,266 @@
+{
+    "lang": "en",
+    "title": [
+        "SNAKISTS"
+    ],
+    "ui": {
+        "games": [
+            "alarmist",
+            "deist",
+            "delist",
+            "demist",
+            "gist",
+            "nudist",
+            "obstructionist",
+            "persist",
+            "plenist",
+            "purist",
+            "sadist",
+            "tourist",
+            "twist",
+            "typist"
+        ],
+        "controls": {
+            "keyboard": [
+                "ARROWS",
+                "CONTROL"
+            ],
+            "touch": [
+                "SWIPES",
+                "CONTROL"
+            ]
+        },
+        "reset": {
+            "keyboard": [
+                "R=RESTART M=MENU"
+            ],
+            "touch": {
+                "restart": [],
+                "menu": []
+            }
+        },
+        "gameover": "GAME OVER",
+        "youwin": "YOU WIN",
+        "youlose": "YOU LOSE",
+        "points": "POINTS"
+    },
+    "menu": {
+        "ist": "MENUISSST",
+        "homepage": "pippinbarr.com",
+        "instructions": {
+            "keyboard": [
+                "UP/DOWN ARROW=MOVE",
+                "RIGHT ARROW=SELECT"
+            ],
+            "touch": [
+                "SWIPE UP/DOWN=MOVE",
+                "SWIPE RIGHT=SELECT"
+            ]
+        }
+    },
+    "definition": {
+        "instructions": {
+            "keyboard": [
+                "RIGHT ARROW=CONTINUE"
+            ],
+            "touch": [
+                "SWIPE RIGHT=CONTINUE"
+            ]
+        }
+    },
+    "snake": {
+        "state": "snake",
+        "menuName": "SSSNAKISSST",
+        "definition": {
+            "word": "snake",
+            "part": "noun",
+            "definition": "Snake"
+        },
+        "outro": [
+            "SNAKED"
+        ]
+    },
+    "alarmist": {
+        "state": "alarmist",
+        "menuName": "ALARMISSST",
+        "definition": {
+            "word": "alarmist",
+            "part": "noun",
+            "definition": "someone who is considered to be exaggerating a danger and so causing needless worry or panic."
+        },
+        "careful": "CAREFUL!",
+        "outro": [
+            "TOLD YOU SO."
+        ]
+    },
+    "deist": {
+        "state": "deist",
+        "menuName": "DEISSST",
+        "definition": {
+            "word": "deist",
+            "part": "noun",
+            "definition": "Someone who believes in a single god who created the world but does not act to influence events."
+        },
+        "controls": [
+            "DO NOT",
+            "INTERVENE"
+        ],
+        "outro": [
+            "WELL THAT",
+            "HAPPENED."
+        ]
+    },
+    "delist": {
+        "state": "menu",
+        "menuName": "DELISSST",
+        "definition": {
+            "word": "delist",
+            "part": "verb",
+            "definition": "Remove from a list or category"
+        },
+        "outro": []
+    },
+    "demist": {
+        "state": "demist",
+        "menuName": "DEMISSST",
+        "definition": {
+            "word": "demist",
+            "part": "verb",
+            "definition": "To remove condensed moisture from"
+        },
+        "outro": [
+            ""
+        ]
+    },
+    "gist": {
+        "state": "gist",
+        "menuName": "GISSST",
+        "definition": {
+            "word": "gist",
+            "part": "noun",
+            "definition": "The substance or essence of a speech or text"
+        },
+        "outro": [
+            "YOU GET",
+            "THE IDEA."
+        ]
+    },
+    "nudist": {
+        "state": "nudist",
+        "menuName": "NUDISSST",
+        "definition": {
+            "word": "nudist",
+            "part": "noun",
+            "definition": "A person who engages in the practice of going naked whereever possible."
+        },
+        "outro": [
+            "AT LEAST YOU",
+            "DIED NUDE."
+        ]
+    },
+    "obstructionist": {
+        "state": "obstructionist",
+        "menuName": "OBSSSTRUCTIONISSST",
+        "definition": {
+            "word": "obstructionist",
+            "part": "ADJECTIVE",
+            "definition": "intentionally trying to stop or slow down an official process."
+        },
+        "outro": [
+            "WATCH OUT",
+            "FOR THAT",
+            "WALL."
+        ]
+    },
+    "persist": {
+        "state": "persist",
+        "menuName": "PERSSSISSST",
+        "definition": {
+            "word": "persist",
+            "part": "verb",
+            "definition": "to continue to exist past the usual time, or to continue to do something in a determined way even when facing difficulties or opposition."
+        },
+        "outro": [
+            "AND YET IT",
+            "PERSISTED."
+        ]
+    },
+    "plenist": {
+        "state": "plenist",
+        "menuName": "PLENISSST",
+        "definition": {
+            "word": "plenist",
+            "part": "noun",
+            "definition": "A believer in plenism; someone who believes that all space is full of matter."
+        },
+        "outro": [
+            "WHAT'S THE",
+            "MATTER?"
+        ]
+    },
+    "purist": {
+        "state": "purist",
+        "menuName": "PURISSST",
+        "definition": {
+            "word": "purist",
+            "part": "noun",
+            "definition": "A person who insists on absolute adherence to traditional rules or structures, especially in language or style."
+        },
+        "outro": [
+            "THE OLD WAYS",
+            "ARE BEST."
+        ]
+    },
+    "sadist": {
+        "state": "sadist",
+        "menuName": "SSSADISSST",
+        "definition": {
+            "word": "sadist",
+            "part": "noun",
+            "definition": "a person who derives pleasure, especially sexual gratification, from inflicting pain or humiliation on others."
+        },
+        "outro": [
+            "WHAT IS",
+            "WRONG",
+            "WITH YOU?"
+        ]
+    },
+    "tourist": {
+        "state": "tourist",
+        "menuName": "TOURISSST",
+        "definition": {
+            "word": "tourist",
+            "part": "noun",
+            "definition": "a person who is traveling or visiting a place for pleasure."
+        },
+        "outro": [
+            "SEE %SITE%",
+            "AND DIE"
+        ]
+    },
+    "twist": {
+        "state": "twist",
+        "menuName": "TWISSST",
+        "definition": {
+            "word": "twist",
+            "part": "verb",
+            "definition": "cause to rotate around something that remains stationary; turn."
+        },
+        "outro": [
+            "COME ON",
+            "BABY"
+        ]
+    },
+    "typist": {
+        "state": "typist",
+        "menuName": "TYPISSST",
+        "definition": {
+            "word": "typist",
+            "part": "noun",
+            "definition": "a person who is skilled in using a typewriter or computer keyboard, especially one who is employed for this purpose."
+        },
+        "outro": [
+            "DULL BOY"
+        ]
+    }
+}

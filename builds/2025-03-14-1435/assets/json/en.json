@@ -1,0 +1,150 @@
+{
+    "lang": "en",
+    "title": [
+        "SNAKISTS"
+    ],
+    "ui": {
+        "games": [
+            "deist",
+            "delist",
+            "gist",
+            "nudist"
+        ],
+        "controls": {
+            "keyboard": [
+                "ARROWS",
+                "CONTROL"
+            ],
+            "touch": [
+                "SWIPES",
+                "CONTROL"
+            ]
+        },
+        "reset": {
+            "keyboard": [
+                "R=RESTART M=MENU"
+            ],
+            "touch": {
+                "restart": [],
+                "menu": []
+            }
+        },
+        "gameover": "GAME OVER",
+        "youwin": "YOU WIN",
+        "youlose": "YOU LOSE",
+        "points": "POINTS"
+    },
+    "menu": {
+        "ist": "MENUISSST",
+        "homepage": "pippinbarr.com",
+        "instructions": {
+            "keyboard": [
+                "UP/DOWN ARROW=SELECT",
+                "RIGHT ARROW=PLAY"
+            ],
+            "touch": [
+                "SWIPE UP/DOWN=SELECT",
+                "SWIPE RIGHT=PLAY"
+            ]
+        }
+    },
+    "definition": {
+        "instructions": {
+            "keyboard": [
+                "RIGHT ARROW=CONTINUE"
+            ],
+            "touch": [
+                "SWIPE RIGHT=CONTINUE"
+            ]
+        }
+    },
+    "snake": {
+        "state": "snake",
+        "menuName": "SSSNAKISSST",
+        "definition": [
+            "SNAKE"
+        ],
+        "outro": [
+            "SNAKED"
+        ]
+    },
+    "deist": {
+        "state": "deist",
+        "menuName": "DEISSST",
+        "definition": [
+            "DEIST (NOUN)",
+            "",
+            "",
+            "SOMEONE WHO BELIEVES",
+            "",
+            "IN A SINGLE GOD WHO",
+            "",
+            "CREATED THE WORLD",
+            "",
+            "BUT DOES NOT ACT TO",
+            "",
+            "INFLUENCE EVENTS."
+        ],
+        "controls": [
+            "DO NOT",
+            "INTERVENE"
+        ],
+        "outro": [
+            "WELL THAT",
+            "HAPPENED."
+        ]
+    },
+    "delist": {
+        "state": "menu",
+        "menuName": "DELISSST",
+        "definition": [
+            "DELIST (VERB)",
+            "",
+            "",
+            "REMOVE FROM A LIST",
+            "",
+            "OR CATEGORY."
+        ],
+        "outro": []
+    },
+    "gist": {
+        "state": "gist",
+        "menuName": "GISSST",
+        "definition": [
+            "GIST (NOUN)",
+            "",
+            "",
+            "THE SUBSTANCE",
+            "",
+            "OR ESSENCE",
+            "",
+            "OF A SPEECH",
+            "",
+            "OR TEXT."
+        ],
+        "outro": [
+            "YOU GET",
+            "THE IDEA."
+        ]
+    },
+    "nudist": {
+        "state": "nudist",
+        "menuName": "NUDISSST",
+        "definition": [
+            "NUDIST",
+            "",
+            "",
+            "A PERSON WHO ENGAGES",
+            "",
+            "IN THE PRACTICE OF",
+            "",
+            "GOING NAKED",
+            "",
+            "WHEREEVER POSSIBLE."
+        ],
+        "outro": [
+            "AT LEAST YOU",
+            "DIED NUDE."
+        ]
+    }
+}

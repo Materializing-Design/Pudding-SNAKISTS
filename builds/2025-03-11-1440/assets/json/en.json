@@ -1,0 +1,105 @@
+{
+    "lang": "en",
+    "title": [
+        "SNAKISTS"
+    ],
+    "ui": {
+        "games": [
+            "gissst",
+            "nudissst"
+        ],
+        "controls": {
+            "keyboard": [
+                "ARROWS",
+                "CONTROL"
+            ],
+            "touch": [
+                "SWIPES",
+                "CONTROL"
+            ]
+        },
+        "reset": {
+            "keyboard": [
+                "R=RESTART M=MENU"
+            ],
+            "touch": {
+                "restart": [],
+                "menu": []
+            }
+        },
+        "gameover": "GAME OVER",
+        "youwin": "YOU WIN",
+        "youlose": "YOU LOSE",
+        "points": "POINTS"
+    },
+    "menu": {
+        "ist": "MENUISSST",
+        "homepage": "pippinbarr.com",
+        "instructions": {
+            "keyboard": [
+                "UP/DOWN ARROW=SELECT",
+                "RIGHT ARROW=PLAY"
+            ],
+            "touch": [
+                "SWIPE UP/DOWN=SELECT",
+                "SWIPE RIGHT=PLAY"
+            ]
+        }
+    },
+    "definition": {
+        "instructions": {
+            "keyboard": [
+                "RIGHT ARROW=CONTINUE"
+            ],
+            "touch": [
+                "SWIPE RIGHT=CONTINUE"
+            ]
+        }
+    },
+    "snake": {
+        "state": "nudissst",
+        "ist": "SSSNAKISSST",
+        "definition": [],
+        "outro": []
+    },
+    "nudissst": {
+        "state": "nudissst",
+        "ist": "NUDISSST",
+        "definition": [
+            "NUDIST",
+            "",
+            "",
+            "A PERSON WHO ENGAGES",
+            "",
+            "IN THE PRACTICE OF",
+            "",
+            "GOING NAKED",
+            "",
+            "WHEREEVER POSSIBLE."
+        ],
+        "outro": [
+            "AT LEAST YOU",
+            "DIED NUDE."
+        ]
+    },
+    "gissst": {
+        "state": "gissst",
+        "ist": "GISSST",
+        "definition": [
+            "GISSST (NOUN)",
+            "",
+            "",
+            "THE SSSUBSSSTANCE",
+            "",
+            "OR ESSSSSSENCE",
+            "",
+            "OF A SSSPEECH",
+            "",
+            "OR TEXT."
+        ],
+        "outro": [
+            "YOU GET",
+            "THE IDEA."
+        ]
+    }
+}
